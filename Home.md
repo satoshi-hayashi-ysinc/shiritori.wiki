@@ -1,1 +1,1 @@
-Welcome to the shiritori wiki!
+ようこそ！ Wikiへ！
